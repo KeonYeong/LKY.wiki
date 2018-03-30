@@ -6,10 +6,6 @@
 ---
 [3. Concurrent Programming Projects](https://github.com/KeonYeong/LKY/wiki/3.-Concurrent-Programming)
 ---
-[4. Pipelined Register Visualization](http://example.com)
----
-[5. Shell Project](http://example.com)
----
 ---
 
 
