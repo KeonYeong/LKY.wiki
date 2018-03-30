@@ -1,6 +1,6 @@
 >**Projects list**
 ---
-[1. Operating System - xv6 Projects](https://github.com/KeonYeong/LKY/wiki/Operating-System-Main)
+[1. Operating System - xv6 Projects](https://github.com/KeonYeong/LKY/wiki/1-Operating-System)
 ---
 [2. Database - B+ Tree Projects](https://github.com/KeonYeong/LKY/wiki/Database)
 ---
