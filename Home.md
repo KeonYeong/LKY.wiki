@@ -1,16 +1,14 @@
 >**Projects list**
 ---
-
 [1. Operating System - xv6 Projects](https://github.com/KeonYeong/LKY/wiki/Operating-System-Main)
-
+---
 [2. Database - B+ Tree Projects](https://github.com/KeonYeong/LKY/wiki/Database)
-
+---
 [3. Concurrent Programming Projects](http://example.com)
-
+---
 [4. Pipelined Register Visualization](http://example.com)
-
+---
 [5. Shell Project](http://example.com)
-
 ---
 
 
