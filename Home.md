@@ -1,3 +1,3 @@
 Welcome to the LKY wiki!
 
-(http://example.com "title")
+[example](http://example.com "title")
