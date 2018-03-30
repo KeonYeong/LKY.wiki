@@ -4,7 +4,7 @@
 ---
 [2. Database - B+ Tree Projects](https://github.com/KeonYeong/LKY/wiki/2.-Database)
 ---
-[3. Concurrent Programming Projects](http://example.com)
+[3. Concurrent Programming Projects](https://github.com/KeonYeong/LKY/wiki/3.-Concurrent-Programming)
 ---
 [4. Pipelined Register Visualization](http://example.com)
 ---
