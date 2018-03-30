@@ -1,4 +1,4 @@
-Welcome to the LKY wiki!
+>**Projects list**
 
 [1. Operating System - xv6 Projects](https://github.com/KeonYeong/LKY/wiki/Operating-System-Main)
 
